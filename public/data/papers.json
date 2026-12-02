@@ -1,0 +1,94 @@
+{
+  "currentlyReading": {
+    "title": "PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution",
+    "authors": "Lang Cao, Hanbing Liu",
+    "link": "https://arxiv.org/abs/2611.36134",
+    "note": "Exploring how multi-step API failures split across planning vs execution."
+  },
+  "papers": [
+    {
+      "id": "model-or-scaffold-2026",
+      "title": "Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory",
+      "authors": "Okan Bulut",
+      "venue": "arXiv",
+      "year": 2026,
+      "date": "2026-11-30",
+      "tag": "Coding Agents",
+      "latest": true,
+      "link": "https://arxiv.org/abs/2611.41619",
+      "summary": "Separates how much of a coding agent's benchmark performance comes from the underlying language model versus the surrounding tool scaffold and retry loop."
+    },
+    {
+      "id": "pse-long-horizon-2026",
+      "title": "PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution",
+      "authors": "Lang Cao, Hanbing Liu",
+      "venue": "arXiv",
+      "year": 2026,
+      "date": "2026-11-26",
+      "tag": "Tool Use",
+      "latest": true,
+      "link": "https://arxiv.org/abs/2611.36134",
+      "summary": "Breaks long-horizon tool-using agent evaluation into planning, tool selection, and execution stages to pinpoint where multi-step API workflows fail."
+    },
+    {
+      "id": "autoragbench-2026",
+      "title": "AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development",
+      "authors": "Hang Zhang, Yuzhi Pan, Ziyao Zhong et al.",
+      "venue": "arXiv",
+      "year": 2026,
+      "date": "2026-11-19",
+      "tag": "RAG",
+      "latest": true,
+      "link": "https://arxiv.org/abs/2611.25582",
+      "summary": "Evaluates whether autonomous LLM agents can design, tune, and assemble complete retrieval-augmented generation pipelines without manual engineering."
+    },
+    {
+      "id": "intent-argument-mediation-2026",
+      "title": "Intent-Conditioned Argument Mediation for Tool-Using LLM Agents: Blocking Trusted-but-Unauthorized Arguments",
+      "authors": "Yulliwas Ameur, Miqeas Pedro Mendes, Samia Bouzefrane",
+      "venue": "arXiv",
+      "year": 2026,
+      "date": "2026-11-23",
+      "tag": "Agent Security",
+      "latest": false,
+      "link": "https://arxiv.org/abs/2611.30745",
+      "summary": "Proposes intent-based checks on tool-call arguments so agents cannot be tricked into sending valid-looking parameters to the wrong endpoint or file."
+    },
+    {
+      "id": "orchestration-reliability-2026",
+      "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
+      "authors": "Olabode Ajenifujah, Zhiqiao Dong, Baris Erol et al.",
+      "venue": "arXiv",
+      "year": 2026,
+      "date": "2026-11-30",
+      "tag": "AI Workflows",
+      "latest": true,
+      "link": "https://arxiv.org/abs/2611.41691",
+      "summary": "Audits how reliably tool-calling LLM agents coordinate real monitoring pipelines, cataloging common orchestration failures and cost trade-offs."
+    },
+    {
+      "id": "federated-agentic-rag-2026",
+      "title": "Federated Agentic RAG for Service Policy Consultation",
+      "authors": "Zhiwei Li, Guodong Long, Allison Clarke et al.",
+      "venue": "arXiv",
+      "year": 2026,
+      "date": "2026-11-26",
+      "tag": "RAG",
+      "latest": false,
+      "link": "https://arxiv.org/abs/2611.35738",
+      "summary": "Decouples domain routing from policy evidence retrieval in agentic RAG so multi-domain assistants stay accurate without centralizing sensitive context."
+    },
+    {
+      "id": "gamerecreationbench-2026",
+      "title": "GameRecreationBench: Can Multimodal Coding Agents Recreate Games through Interactive Play?",
+      "authors": "Lidong Lu, Lidong Zou, Tong Lu et al.",
+      "venue": "arXiv",
+      "year": 2026,
+      "date": "2026-11-30",
+      "tag": "Coding Agents",
+      "latest": false,
+      "link": "https://arxiv.org/abs/2611.41733",
+      "summary": "Tests whether multimodal coding agents can infer game mechanics purely by playing and then rebuild playable software from scratch."
+    }
+  ]
+}

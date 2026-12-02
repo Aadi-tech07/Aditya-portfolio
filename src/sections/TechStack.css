@@ -1,0 +1,131 @@
+.stack-badges {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 40px 0 28px;
+}
+
+.stack-badge {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  background: var(--surface);
+  transition: border-color 0.25s ease-out, box-shadow 0.25s ease-out, transform 0.25s ease-out;
+}
+
+.stack-badge:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+  box-shadow: 0 0 24px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+.stack-orbit-wrap {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-full);
+  padding: 10px 0;
+  margin-bottom: 28px;
+  background: var(--surface);
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+
+.stack-orbit-track {
+  display: inline-flex;
+  gap: 10px;
+  white-space: nowrap;
+  animation: skillOrbit 34s linear infinite;
+}
+
+.stack-orbit-wrap:hover .stack-orbit-track {
+  animation-play-state: paused;
+}
+
+.stack-orbit-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-dim);
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+}
+
+@keyframes skillOrbit {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.stack-groups {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.stack-group {
+  height: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+  background: var(--surface);
+  transition: border-color 0.3s ease-out, box-shadow 0.3s ease-out, transform 0.3s ease-out;
+}
+
+.stack-group:hover {
+  border-color: var(--text);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px color-mix(in srgb, var(--text) 14%, transparent);
+}
+
+.stack-group-title {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  margin-bottom: 18px;
+}
+
+.stack-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Per-skill 3D glow + subtle lift */
+.stack-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  padding: 10px 16px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  transition: border-color 0.25s ease-out, box-shadow 0.25s ease-out, transform 0.25s ease-out, color 0.25s ease-out;
+}
+
+.stack-chip:hover {
+  border-color: var(--accent);
+  color: var(--text);
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 8px 22px color-mix(in srgb, var(--accent) 20%, transparent);
+}
+
+.stack-chip-icon {
+  font-size: 1rem;
+  flex-shrink: 0;
+  color: var(--accent);
+}
+
+@media (max-width: 860px) {
+  .stack-badges { grid-template-columns: repeat(2, 1fr); }
+  .stack-groups { grid-template-columns: 1fr; }
+}

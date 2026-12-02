@@ -1,0 +1,118 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: color-mix(in srgb, var(--bg) 85%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 78px;
+  gap: 20px;
+}
+
+.nav-brand {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.nav-pill {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.nav-pill a {
+  position: relative;
+  z-index: 1;
+  padding: 8px 18px;
+  border-radius: var(--radius-full);
+  font-size: 0.9rem;
+  color: var(--text-dim);
+  transition: color 0.3s ease;
+}
+
+.nav-pill a:hover { color: var(--text); }
+
+.nav-pill a.active { color: var(--text); font-weight: 600; }
+
+/* The sliding underline. Navbar.jsx measures the active link's own
+   offsetLeft/offsetWidth and updates this element's transform/width —
+   the transition below is what makes it glide left-to-right instead
+   of teleporting. */
+.nav-indicator {
+  position: absolute;
+  left: 0;
+  bottom: 6px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--accent);
+  transition: transform 0.4s cubic-bezier(0.65, 0, 0.35, 1), width 0.4s cubic-bezier(0.65, 0, 0.35, 1);
+  pointer-events: none;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 860px) {
+  .nav-pill { display: none; }
+  .nav-hire, .nav-hire-wrap { display: none; }
+  .nav-burger {
+    display: flex;
+  }
+}
+
+.nav-burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  align-items: center;
+}
+
+.nav-burger span {
+  width: 16px;
+  height: 1.5px;
+  background: var(--text);
+  border-radius: 2px;
+}
+
+.nav-mobile {
+  display: none;
+  flex-direction: column;
+  border-top: 1px solid var(--line);
+  padding: 10px 28px 18px;
+}
+
+.nav-mobile a {
+  padding: 14px 4px;
+  font-size: 1rem;
+  color: var(--text-dim);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav-mobile a.active { color: var(--text); font-weight: 600; }
+.nav-mobile a:last-child { border-bottom: none; }
+
+@media (max-width: 860px) {
+  .nav-mobile { display: flex; }
+}

@@ -1,0 +1,58 @@
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  border-radius: 50%;
+  will-change: transform;
+}
+
+.cursor-dot {
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  margin-top: -3px;
+  background: var(--text);
+  transition: opacity 0.2s ease-out, background 0.2s ease-out;
+}
+
+.cursor-ring {
+  border: 1.5px solid var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-width 0.2s ease-out, background 0.2s ease-out, border-color 0.2s ease-out;
+}
+
+.cursor-ring.is-filled {
+  background: #ffffff;
+  border-width: 0;
+  mix-blend-mode: difference;
+}
+
+.cursor-ring.is-text {
+  border-color: var(--accent);
+  border-width: 1.5px;
+}
+
+.cursor-ring.is-view {
+  background: #ffffff;
+  mix-blend-mode: difference;
+}
+
+.cursor-label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #0a0a0a;
+}
+
+@media (pointer: coarse) {
+  .cursor-dot,
+  .cursor-ring {
+    display: none;
+  }
+}
